@@ -6,7 +6,8 @@
     - 没有 JS 时显示列表里的第一条。
   主题升级时，如果背景/头像部分有更新，记得把这里的对应段落同步过去。
 */}}
-{{ $slogans := site.Data.slogans }}
+{{/* hugo.Data 取代已废弃的 .Site.Data / site.Data（Hugo v0.156.0 起） */}}
+{{ $slogans := hugo.Data.slogans }}
 {{ $disableImageOptimization := .Site.Params.disableImageOptimization | default false }}
 <article class="prose dark:prose-invert max-w-full">
   <div class="relative">
