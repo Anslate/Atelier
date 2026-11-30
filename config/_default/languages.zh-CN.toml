@@ -8,7 +8,9 @@ title = "摇月的魔法工坊"
   displayName = "简体中文"
   isoCode = "zh-CN"
   rtl = false
-  dateFormat = "Jan 2 15:04 MST 2006"
+  # 用字面量 CST 而不是 Go 的 MST 占位符：MST 依赖构建机的时区数据库，
+  # 在 UTC 服务器上会渲染成 +0800（例如 "Nov 10 17:23 +0800 2026"）
+  dateFormat = "Jan 2 15:04 CST 2006"
   logo = "/homepage/title.svg"
   # secondaryLogo = "img/secondary-logo.png"
   description = "摇月的魔法工坊"
