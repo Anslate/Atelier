@@ -25,6 +25,12 @@
   pageRef = "ch32v003_doc"
   weight = 1
 
+ [[main]]
+  name = "NumPy简易文档"
+  parent = "文档"
+  pageRef = "numpy"
+  weight = 2
+
 [[main]]
   name = "短评"
   pageRef = "reviews"
