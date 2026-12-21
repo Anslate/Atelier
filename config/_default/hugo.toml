@@ -3,7 +3,7 @@
 # https://blowfish.page/docs/getting-started/
 
 theme = "blowfish" # UNCOMMENT THIS LINE
-baseURL = "https://YuzukiAtelier.com/"
+baseURL = "https://blog.yuzukiatelier.com/"
 defaultContentLanguage = "zh-CN"
 # 固定站点时区为北京时间，未带时区偏移的日期（front matter / time.AsTime）按 +08:00 解析，
 # 避免本地（CST）与线上构建机（多为 UTC）解析结果不一致
