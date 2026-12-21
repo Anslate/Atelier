@@ -19,6 +19,20 @@
     margin-bottom: 0.5em;
 }
 
+.prose .article-license p {
+    text-indent: 0;
+}
+
+.article-license-badge {
+    display: inline-block;
+}
+
+.prose .article-license-badge img {
+    width: 88px;
+    height: 31px;
+    margin: 0;
+}
+
 /* ==========================================================================
    主页随机 slogan —— Minecraft 风格 splash
    文案来自 data/slogans.yaml，每次打开/刷新首页随机取一条。
